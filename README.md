@@ -168,7 +168,7 @@ LLMs · RAG · Explainable AI · Recommender Systems · Vector Retrieval
 
 - Highest CGPA Award — Computer Engineering
 - NPTEL Compiler Design — Elite Certification, Top 5%
-- Treasurer — IEEE GCET Student Branch
+- Branch Representative(Computer Engineering)  — IEEE GCET Student Branch
 - Smart India Hackathon — College-level selection
 
 ---
